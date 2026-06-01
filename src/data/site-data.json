@@ -1,0 +1,264 @@
+{
+  "business": {
+    "name": "HairFlix Salon",
+    "category": "Beauty salon",
+    "address": "Ahmedabad, Gujarat",
+    "phone": "079 1234",
+    "email": "",
+    "website": "",
+    "mapUrl": "",
+    "latitude": "",
+    "longitude": "",
+    "rating": "4.5",
+    "reviewsCount": "0",
+    "openingHours": "",
+    "logo": null,
+    "images": [],
+    "description": "Unisex salon",
+    "socials": {}
+  },
+  "content": {
+    "hero": {
+      "headline": "Redefine Your Style, Transform Your Confidence",
+      "subheadline": "HairFlix brings Ahmedabad's most innovative styling experience to life. Discover a personalized transformation that reflects your unique personality and urban sophistication.",
+      "cta": "Book Your Transformation",
+      "ctaSecondary": "View Our Gallery"
+    },
+    "about": {
+      "title": "Where Artistry Meets Personal Expression",
+      "story": "Founded in the heart of Ahmedabad, HairFlix Salon emerged from a passion to revolutionize personal styling. Our team combines technical precision with creative vision, understanding that every haircut tells a story unique to the individual.",
+      "highlights": [
+        {
+          "icon": "✂️",
+          "title": "Unisex Expertise",
+          "description": "Tailored styles for every gender and hair type"
+        },
+        {
+          "icon": "🌟",
+          "title": "Precision Techniques",
+          "description": "Advanced cutting and styling methodologies"
+        },
+        {
+          "icon": "🌿",
+          "title": "Sustainable Products",
+          "description": "Eco-friendly, professional-grade hair care"
+        },
+        {
+          "icon": "🎨",
+          "title": "Personalized Consultation",
+          "description": "Individual styling strategy for each client"
+        }
+      ]
+    },
+    "services": {
+      "title": "Your Style, Our Canvas",
+      "items": [
+        {
+          "icon": "💇‍♀️",
+          "title": "Women's Haircut",
+          "description": "Precision cutting that frames your face and complements your personal aesthetic"
+        },
+        {
+          "icon": "💇‍♂️",
+          "title": "Men's Grooming",
+          "description": "Contemporary styles that balance professional polish and individual character"
+        },
+        {
+          "icon": "🎨",
+          "title": "Color Transformation",
+          "description": "Artful coloring techniques that enhance your natural beauty"
+        },
+        {
+          "icon": "💆",
+          "title": "Hair Treatments",
+          "description": "Revitalizing treatments that restore shine and health"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Voices of Transformation",
+      "items": [
+        {
+          "name": "Rajesh Patel",
+          "role": "Marketing Professional",
+          "text": "HairFlix completely understands modern styling. My haircut makes me feel confident in every meeting.",
+          "rating": 5
+        },
+        {
+          "name": "Priya Sharma",
+          "role": "Fashion Designer",
+          "text": "They're not just stylists, they're true artists who understand personal expression.",
+          "rating": 5
+        },
+        {
+          "name": "Amit Kumar",
+          "role": "Tech Entrepreneur",
+          "text": "Professional, quick, and always on-trend. My go-to salon in Ahmedabad.",
+          "rating": 5
+        }
+      ]
+    },
+    "faq": {
+      "title": "Style Insights & Answers",
+      "items": [
+        {
+          "question": "How long does a typical haircut take?",
+          "answer": "Most haircuts range between 45-60 minutes, ensuring meticulous attention to detail"
+        },
+        {
+          "question": "Do you offer weekend appointments?",
+          "answer": "Yes, we have extended weekend hours to accommodate busy professionals"
+        },
+        {
+          "question": "What hair products do you use?",
+          "answer": "We exclusively use professional, cruelty-free products that protect and nourish your hair"
+        },
+        {
+          "question": "Can I book online?",
+          "answer": "Absolutely! Online booking is available 24/7 through our website and mobile platform"
+        },
+        {
+          "question": "Do you do color corrections?",
+          "answer": "Our expert colorists specialize in complex color transformations and corrections"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Your Style Journey Begins Here",
+      "subtitle": "Schedule your personalized consultation with Ahmedabad's most innovative styling team"
+    },
+    "cta": {
+      "title": "Unlock Your Perfect Style",
+      "subtitle": "Transform your look, elevate your confidence",
+      "button": "Book Now"
+    },
+    "meta": {
+      "title": "HairFlix Salon - Ahmedabad's Premier Unisex Hair Styling",
+      "description": "Innovative hair styling in Ahmedabad. Personalized cuts, colors, and treatments that celebrate your unique style."
+    }
+  },
+  "pages": [
+    {
+      "slug": "",
+      "title": "Home",
+      "type": "home",
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "variant": "split"
+        },
+        {
+          "id": "services-preview",
+          "type": "grid",
+          "columns": 3,
+          "variant": "cards"
+        },
+        {
+          "id": "home-cta",
+          "type": "cta",
+          "variant": "banner"
+        }
+      ]
+    },
+    {
+      "slug": "about",
+      "title": "Where Artistry Meets Personal Expression",
+      "type": "about",
+      "sections": [
+        {
+          "id": "about-full",
+          "type": "narrative",
+          "variant": "split-image"
+        },
+        {
+          "id": "highlights",
+          "type": "grid",
+          "columns": 2,
+          "variant": "compact"
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "title": "Your Style, Our Canvas",
+      "type": "services",
+      "sections": [
+        {
+          "id": "services-full",
+          "type": "grid",
+          "columns": 3,
+          "variant": "detailed"
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "title": "Your Style Journey Begins Here",
+      "type": "contact",
+      "sections": [
+        {
+          "id": "contact-full",
+          "type": "contact",
+          "variant": "split-map"
+        }
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "design": {
+    "colors": {
+      "primary": "#be185d",
+      "primaryHover": "#9d174d",
+      "secondary": "#b8860b",
+      "accent": "#7c3aed",
+      "background": "#fefcfa",
+      "surface": "#fdf2f8",
+      "text": "#2c2c2c",
+      "textMuted": "#6b7280",
+      "border": "#e5e7eb"
+    },
+    "typography": {
+      "headingFont": "Playfair Display",
+      "bodyFont": "Jost",
+      "headingWeight": 600,
+      "bodyWeight": 400,
+      "baseSize": 16,
+      "scale": 1.25,
+      "lineHeight": 1.7
+    },
+    "spacing": {
+      "sectionPadding": "80px",
+      "containerWidth": "1100px",
+      "cardPadding": "24px",
+      "gap": "24px"
+    },
+    "radius": {
+      "button": "8px",
+      "card": "12px",
+      "image": "16px"
+    },
+    "shadows": {
+      "card": "0 4px 6px rgba(0,0,0,0.1)",
+      "cardHover": "0 8px 15px rgba(0,0,0,0.15)"
+    },
+    "darkMode": false
+  }
+}
